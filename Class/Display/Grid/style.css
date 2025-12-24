@@ -1,0 +1,25 @@
+.Parent {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+
+   /* grid-template-rows: repeat(14,1fr); */
+    
+    
+   
+}
+
+.Child {
+    background-color: red;
+    width: 200px;
+    height: 400px;
+    text-align: center;
+    font-size: 40px;
+    /* padding: 20px; */
+    border: 1px solid white;
+    
+
+}
